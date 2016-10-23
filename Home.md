@@ -1,5 +1,5 @@
 Welcome to the study_unity wiki!
 
-doc
+doc for study
 
 * https://speakerdeck.com/unitydojo/asetutoyun-yong-besutopurakuteisu
